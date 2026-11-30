@@ -6,7 +6,7 @@
 - 🔐 Experienced with JWT authentication, role-based authorization, and RESTful APIs
 - 🧠 Strong foundation in OOP, data structures and algorithms, and database design
 - 🎓 Final-year Management Information Systems student, Delta Higher Institute (class of 2027)
-- 💼 **Open to junior .NET / full-stack developer roles**
+- 💼 **Open to .NET / full-stack developer roles**
 
 ---
 
