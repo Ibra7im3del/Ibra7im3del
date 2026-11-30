@@ -1,10 +1,11 @@
 # Hi there, I'm Ibrahim 👋
 
- Full-Stack .NET Developer with hands-on experience building and deploying web 
-applications using C#, ASP.NET Core Web API, Entity Framework Core, SQL Server, and React.js. 
-Built and deployed a full-stack e-commerce application with JWT authentication, role-based 
-authorization, and RESTful APIs. Strong foundation in OOP, data structures and algorithms, and 
-database design. Seeking a .NET / full-stack developer role
+Full-Stack .NET Developer with hands-on experience building and deploying web
+applications using C#, ASP.NET Core Web API, Entity Framework Core, SQL Server, and React.js.
+Built and deployed two full-stack applications (an e-commerce store and a job portal) with JWT authentication, role-based
+authorization, and RESTful APIs. Strong foundation in OOP, data structures and algorithms, and
+database design. Seeking a .NET / full-stack developer role.
+
 ---
 
 ### 🛠️ Tech Stack & Tools
@@ -14,6 +15,7 @@ database design. Seeking a .NET / full-stack developer role
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET" />
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -22,8 +24,12 @@ database design. Seeking a .NET / full-stack developer role
 ---
 
 ### 🚀 Featured Projects
+
+* 🛒 **E-Store (Full-Stack E-Commerce):** React frontend + ASP.NET Core Web API with JWT authentication, role-based authorization, and Paymob payment.
+  [Live Demo](https://e-store-psi-five.vercel.app) · [Frontend](https://github.com/Ibra7im3del/Ecommerce-Frontend) · [Backend](https://github.com/Ibra7im3del/Ecommerce-Backend)
+* 💼 **CareerUp (Full-Stack Job Portal):** React (Vite, Tailwind) frontend + ASP.NET Core API with Identity and JWT authentication, role-based access (Employer / Job Seeker), and an English/Arabic interface.
+  [Live Demo](https://career-up-frontend-kohl.vercel.app) · [Frontend](https://github.com/Ibra7im3del/JobPorta_Project) · [Backend](https://github.com/Ibra7im3del/JobPortalApi)
 * 🌐 **Personal Portfolio:** My personal website showcasing my skills, journey, and latest projects (Built with HTML, CSS, and JS).
-* *Keep an eye out! More advanced .NET & Web applications are coming very soon.*
 
 ---
 
@@ -37,7 +43,5 @@ database design. Seeking a .NET / full-stack developer role
 
 ### 🤝 Connect with Me
 
-- **LinkedIn:** [My LinkedIn Profile URL](https://linkedin.com/in/ibrahim-adel-734479409?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
-
+- **LinkedIn:** [linkedin.com/in/ibra7imadel](https://linkedin.com/in/ibra7imadel)
 - **Email:** ibra7imadel@gmail.com
-ده الريدمي الحالي، وحط مشروع الجوب بورتال معاهم اللي هو الكارير أب.
